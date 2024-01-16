@@ -8,4 +8,3 @@ Stay informed about the progress of our project:
 
 * GitHub Projects [KANBAN board]().
 * Biweekly [meeting minutes]().
-- [Project Information](https://github.com/CMPUT301F23T20/JavaJeniuses/wiki/Project-Information) - Discover the resources used and get access to our weekly
