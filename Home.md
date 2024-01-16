@@ -1,4 +1,4 @@
-### Welcome to the ECE-492-Capstone Wiki!
+# Welcome to the ECE-492-Capstone Wiki!
 
 This page serves as the central hub for all the essential information about our project.
 
