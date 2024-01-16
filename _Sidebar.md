@@ -1,4 +1,4 @@
-### **[Home](https://github.com/ECE-492-SnakesAndAdders/ECE-492-Capstone/wiki)**
+# [Home](https://github.com/ECE-492-SnakesAndAdders/ECE-492-Capstone/wiki)
 
 [GitHub Projects Page]()
 
