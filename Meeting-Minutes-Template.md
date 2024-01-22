@@ -11,6 +11,10 @@
 | Isaac Joffe | &#9745; `if present, else` &#9746; |
 | David Onchuru | &#9745; `if present, else` &#9746; |
 
+| Other Attendees |
+| --------------- |
+| Name |
+
 ## Tasks Completed
 
 | Group Member | Tasks Completed |
