@@ -27,10 +27,10 @@
 ## Agenda
 
 * Run through the [Google docs](https://docs.google.com/document/d/1sXSTl2Ay6T8p4tP6DC32C-aAsn7yH1AQCnKBvlG2Eh4/edit) with our questions
-  * `Result of discussion`
-* `Second topic to be discussed in the meeting`
-  * `Result of discussion`
-* `etc.`
+  * Result of discussion
+* Second topic to be discussed in the meeting
+  * Result of discussion`
+* etc.
 
 ## Action Items
 
