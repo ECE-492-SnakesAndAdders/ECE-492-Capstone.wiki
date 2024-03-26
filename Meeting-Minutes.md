@@ -4,6 +4,7 @@ This page contains a record of our biweekly meetings.
 
 ## Biweekly Meetings
 
+* [March 27](https://github.com/ECE-492-SnakesAndAdders/ECE-492-Capstone/wiki/03-27-2024-Meeting)
 * [March 13](https://github.com/ECE-492-SnakesAndAdders/ECE-492-Capstone/wiki/03-13-2024-Meeting)
 * [February 28](https://github.com/ECE-492-SnakesAndAdders/ECE-492-Capstone/wiki/02-28-2024-Meeting)
 * [February 14](https://github.com/ECE-492-SnakesAndAdders/ECE-492-Capstone/wiki/02-14-2024-Meeting)
